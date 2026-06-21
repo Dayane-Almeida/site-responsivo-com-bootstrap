@@ -1,0 +1,147 @@
+footer {
+
+            background: linear-gradient(135deg, #0d1b2a, #1b263b);
+
+            color: white;
+
+            margin-top: 80px;
+
+        }
+
+        .footer-logo {
+
+            font-size: 34px;
+
+            font-weight: bold;
+
+            color: #ffffff;
+
+            letter-spacing: 2px;
+
+        }
+
+        .footer-descricao {
+
+            color: #d9d9d9;
+
+            line-height: 1.8;
+
+            text-align: justify;
+
+        }
+
+        .footer-titulo {
+
+            font-size: 20px;
+
+            font-weight: bold;
+
+            margin-bottom: 20px;
+
+            color: #ffffff;
+
+        }
+
+        .footer-links {
+
+            list-style: none;
+
+            padding: 0;
+
+        }
+
+        .footer-links li {
+
+            margin-bottom: 12px;
+
+        }
+
+        .footer-links a {
+
+            color: #d9d9d9;
+
+            text-decoration: none;
+
+            transition: .3s;
+
+        }
+
+        .footer-links a:hover {
+
+            color: #ffc107;
+
+            padding-left: 8px;
+
+        }
+
+        .footer-contato i {
+
+            color: #ffc107;
+
+            margin-right: 10px;
+
+            font-size: 18px;
+
+        }
+
+        .footer-contato p {
+
+            color: #d9d9d9;
+
+            margin-bottom: 15px;
+
+        }
+
+        .redes-sociais a {
+
+            display: inline-flex;
+
+            justify-content: center;
+
+            align-items: center;
+
+            width: 45px;
+
+            height: 45px;
+
+            border-radius: 50%;
+
+            background: rgba(255, 255, 255, .1);
+
+            color: white;
+
+            font-size: 20px;
+
+            margin-right: 10px;
+
+            transition: .3s;
+
+            text-decoration: none;
+
+        }
+
+        .redes-sociais a:hover {
+
+            background: #ffc107;
+
+            color: #000;
+
+            transform: translateY(-5px);
+
+        }
+
+        .linha {
+
+            border-color: rgba(255, 255, 255, .2);
+
+        }
+
+        .copyright {
+
+            color: #cfcfcf;
+
+            text-align: center;
+
+            font-size: 15px;
+
+        }
